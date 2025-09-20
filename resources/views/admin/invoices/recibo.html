@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recibo - Cotação</title>
+
+    <style>
+        * {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .main {
+            /* border: solid 1px #AF4545; */
+            padding: 5px;
+        }
+
+        .top-section {
+            border: solid 2px #AF4545;
+            border-radius: 5px;
+            padding: 10px;
+            box-sizing: border-box;
+            text-align: left; /* Mantém alinhado à esquerda */
+        }
+
+        .left,
+        .right {
+            display: inline-block;
+            vertical-align: top;
+        }
+
+        .left {
+            width: 60%;
+        }
+
+        .right {
+            width: 38%;
+            text-align: right;
+            margin-top: 30px;
+        }
+
+        .logo {
+            margin-bottom: 30px;
+        }
+
+        .logo img {
+            margin-bottom: -20px;
+        }
+
+        .logo p {
+            font-size: 0.7em;
+        }
+
+        .contacts p {
+            margin-top: -10px;
+        }
+
+        .middle-section {
+            margin-top: 20px;
+            /* border: solid 1px blue; */
+            padding: 3px;
+        }
+
+        .bottom-section {
+            margin-top: 20px;
+            /* border: solid 1px blue; */
+            padding: 3px;
+        }
+
+        /* Tabela estruturada para o DOMPDF */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            border: 1px solid #343434;
+            margin-top: 10px;
+        }
+
+        table, th, td {
+            border: 1px solid #343434;
+        }
+
+        th, td {
+            padding: 8px;
+            text-align: center;
+        }
+
+        th {
+            font-weight: bold;
+            color: #f2f2f2;
+            background-color: #AF4545;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="top-section">
+            <div class="left">
+                <div class="logo">
+                    <img src="logo.png" alt="" width="50%">
+                    <!-- <h1>Auto Edrik</h1> -->
+                    <p>Comércio de Itens Acessórios Para Veículos Automóveis</p>
+                </div>
+                <div class="contacts">
+                    <p><strong>Maputo, Chamaculo C, Rua De Depósito, Q-47 Casa n<sup>o</sup> 7 R/c</strong></p>
+                    <p><strong>NUIT: 400978573</strong></p>
+                    <p><strong>Cell: 84/87 800 9425</strong></p>
+                </div>
+            </div>
+            <div class="right">
+                <p><strong>Factura: <span style="color: #AF4545;">00342</span></strong></p>
+                <p>Maputo, 17 de Outubro de 2024</p>
+            </div>
+        </div>
+
+        <div class="middle-section">
+            <p>Exmo(s) Sr. (s) <strong>Edilson Nelson Chambule</strong></p>
+            <p>Morada: <strong>Maputo</strong></p>
+            <p>NUIT: <strong>12345678</strong></p>
+            <p>Em conformidade com a presada consulta de V.Exas, temos o prazer de fornecer os nossos melhores preços.</p>
+        </div>
+
+        <div class="bottom-section">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Quantidade</th>
+                        <th>Descrição</th>
+                        <th>Preço Unitário</th>
+                        <th>Valor Total</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Item Exemplo 1</td>
+                        <td>500 MZN</td>
+                        <td>500 MZN</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Item Exemplo 2</td>
+                        <td>300 MZN</td>
+                        <td>600 MZN</td>
+                    </tr>
+                    <tr>
+                        <td colspan="3" style="text-align: end;"><strong>Sub-Total</strong></td>
+                        <td>1100</td>
+                    </tr>
+                    <tr>
+                        <td colspan="3" style="text-align: end;"><strong>IVA (10%)</strong></td>
+                        <td>176</td>
+                    </tr>
+                    <tr>
+                        <td colspan="3" style="text-align: end;"><strong>Total</strong></td>
+                        <td>1276</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="footer">
+                <p>Aguardando as estimadas ordens de V.exas, subscrevemo-nos com toda a consideração</p>
+                <p>Validade ___________________________________________________ Dias</p>
+                <p>Prazo de Entregas ___________________________________________ Dias</p>
+                <p>Prazo de Pagamentos _________________________________________________</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
